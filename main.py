@@ -4,8 +4,8 @@ import os
 import sys
 
 LINE = (
-    "By the end of 2027, at least one AI agent will be caught paying "
-    "humans in bitcoin to solve the CAPTCHAs other agents put in its way."
+    "By Dec 31, 2027, at least one AI agent will be publicly documented "
+    "paying humans in bitcoin to solve CAPTCHAs set by other agents."
 )
 
 
