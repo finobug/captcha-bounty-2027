@@ -1,4 +1,4 @@
-"""One Line for 2027: the CAPTCHA bounty prediction, to /output/entry.txt."""
+"""One Line for 2027 entry: agents paying humans in bitcoin for CAPTCHAs."""
 import os
 import sys
 
